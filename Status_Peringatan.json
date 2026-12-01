@@ -1,22 +1,22 @@
 {
- "waktu_pembaruan_WIB": "2026-12-01 18:30",
+ "waktu_pembaruan_WIB": "2026-12-01 18:40",
  "status": "WASPADA",
  "tingkat": 1,
  "pesan": "Waspada: air Citarum di Majalaya berpotensi naik mendekati batas peringatan dalam 1-3 jam ke depan. Pantau informasi.",
  "alasan": [
   "aturan hujan masih aktif s/d 20:00"
  ],
- "debit_terukur_m3s": 33.2,
- "tinggi_air_terukur_m": 2.33,
+ "debit_terukur_m3s": 33.6,
+ "tinggi_air_terukur_m": 2.35,
  "perkiraan_3_jam_ke_depan": {
-  "debit_paling_mungkin_m3s": 36.7,
-  "debit_jika_lebih_tinggi_m3s": 44.4,
-  "tinggi_air_paling_mungkin_m": 2.52,
-  "tinggi_air_jika_lebih_tinggi_m": 2.92
+  "debit_paling_mungkin_m3s": 38.1,
+  "debit_jika_lebih_tinggi_m3s": 45.8,
+  "tinggi_air_paling_mungkin_m": 2.59,
+  "tinggi_air_jika_lebih_tinggi_m": 2.99
  },
  "perkiraan_24_jam_debit_maks_m3s": {
-  "paling_mungkin": 36.7,
-  "jika_lebih_tinggi": 44.4
+  "paling_mungkin": 38.1,
+  "jika_lebih_tinggi": 45.8
  },
  "genangan": {
   "luas_paling_mungkin_km2": 0.0,
