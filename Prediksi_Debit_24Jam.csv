@@ -1,0 +1,25 @@
+Waktu Prediksi WIB,Prediksi Debit (m3/s),P10 (m3/s),P90 (m3/s),Sumber,Model
+2026-12-17 02:00:00,21.32,15.77,29.54,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 03:00:00,19.97,14.68,27.41,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 04:00:00,19.0,14.66,25.92,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 05:00:00,18.23,14.72,24.1,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 06:00:00,17.59,14.47,22.73,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 07:00:00,17.03,14.13,21.68,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 08:00:00,16.59,13.82,20.97,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 09:00:00,16.25,13.61,20.31,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 10:00:00,15.94,13.4,19.74,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 11:00:00,15.74,13.27,19.11,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 12:00:00,15.55,13.14,18.65,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 13:00:00,15.41,13.01,18.36,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 14:00:00,15.41,12.99,18.25,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 15:00:00,15.52,13.02,18.32,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 16:00:00,15.71,13.12,18.51,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 17:00:00,16.12,13.42,18.95,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 18:00:00,16.71,13.8,19.64,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 19:00:00,17.43,14.31,20.67,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 20:00:00,18.2,14.76,22.28,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 21:00:00,18.75,14.99,23.48,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 22:00:00,19.37,15.3,24.65,fallback_hujan,ML1_Majalaya_v1
+2026-12-17 23:00:00,19.53,15.34,25.97,fallback_hujan,ML1_Majalaya_v1
+2026-12-18 00:00:00,19.57,15.28,27.17,fallback_hujan,ML1_Majalaya_v1
+2026-12-18 01:00:00,19.3,14.94,27.87,fallback_hujan,ML1_Majalaya_v1
