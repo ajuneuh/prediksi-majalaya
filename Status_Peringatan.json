@@ -1,5 +1,5 @@
 {
- "waktu_pembaruan_WIB": "2027-01-02 04:00",
+ "waktu_pembaruan_WIB": "2027-01-02 07:00",
  "status": "DATA TERBATAS",
  "tingkat": 0,
  "pesan": "Data terbatas: sensor muka air Citarum di Majalaya tidak mengirim data (hanya angka nol). Pengamatan terakhir yang sah 16 Des 2026 pukul 09.00 WIB dari AWLR Majalaya, BBWS Citarum. Perkiraan saat ini hanya dari data hujan. Status ini bukan tanda aman; pantau sungai dan informasi BPBD.",
@@ -9,14 +9,14 @@
  "debit_terukur_m3s": null,
  "tinggi_air_terukur_m": null,
  "perkiraan_3_jam_ke_depan": {
-  "debit_paling_mungkin_m3s": 11.5,
-  "debit_jika_lebih_tinggi_m3s": 14.6,
-  "tinggi_air_paling_mungkin_m": 1.03,
-  "tinggi_air_jika_lebih_tinggi_m": 1.24
+  "debit_paling_mungkin_m3s": 11.2,
+  "debit_jika_lebih_tinggi_m3s": 14.3,
+  "tinggi_air_paling_mungkin_m": 1.01,
+  "tinggi_air_jika_lebih_tinggi_m": 1.22
  },
  "perkiraan_24_jam_debit_maks_m3s": {
-  "paling_mungkin": 12.3,
-  "jika_lebih_tinggi": 17.3
+  "paling_mungkin": 12.5,
+  "jika_lebih_tinggi": 16.9
  },
  "genangan": {
   "luas_paling_mungkin_km2": 0.0,
@@ -44,7 +44,7 @@
  "dasar_perkiraan": "data hujan",
  "pengamatan_terakhir": {
   "waktu_WIB": "2026-12-16 09:00",
-  "umur_jam": 403.0,
+  "umur_jam": 406.0,
   "sumber": "AWLR Majalaya, BBWS Citarum"
  }
 }
